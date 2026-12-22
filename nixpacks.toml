@@ -1,0 +1,3 @@
+# Coolify(nixpacks) 기본 nixpkgs에는 nodejs_24가 없어, Node 24.22.3이 든 nixos-26.11 커밋으로 고정한다.
+[phases.setup]
+nixpkgsArchive = "1fbe61b5b2777efca71359c92e61e1a638760997"
